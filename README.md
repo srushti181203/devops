@@ -6,8 +6,8 @@ Fully automated commit-to-deployment pipeline built with Jenkins, Maven, SonarQu
 
 ## Pipeline Overview
 
-![Jenkins CI Pipeline](diagrams/jenkins-pipeline.png)
 
+"C:\Users\srush\OneDrive\Pictures\cicd automation 2.jpeg"
 ---
 
 ## SonarQube Analysis Stage
